@@ -1,5 +1,6 @@
 server:
   port: 8080
+  address: 0.0.0.0
 spring:
   datasource:
     url: jdbc:oracle:thin:@//localhost:1522/FREEPDB1
